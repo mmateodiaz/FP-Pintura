@@ -24,7 +24,7 @@ const categoriasTrabajos = [
         subtitulo: 'Terminación prolija en aberturas, rejas y marcos exteriores.',
       },
       {
-        src: '/Casa4.jpg',
+        src: '/Casa4.jpeg',
         subtitulo: 'Fachada terminada y limpieza completa de veredas y espacios exteriores.',
       },
     ],

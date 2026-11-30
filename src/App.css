@@ -83,20 +83,19 @@ html, body {
   margin-left: -50vw;
   margin-right: -50vw;
   background:
-    linear-gradient(rgba(15, 23, 42, 0.58), rgba(15, 23, 42, 0.72)),
+    linear-gradient(rgba(15, 23, 42, 0.42), rgba(15, 23, 42, 0.55)),
     url('/fp-fondo.jpeg') center / cover no-repeat,
     #1b2a4a;
   color: #f1f5f9;
-  padding: 13rem 4% 9rem 4%;
+  padding: 3.5rem 4% 3.5rem 4%; /* Menos padding arriba y abajo */
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  min-height: 85vh;
+  justify-content: space-between; /* Empuja el texto arriba y los botones abajo */
+  min-height: 88vh;
   margin-top: 73px;
 }
-
 .hero h1,
 .hero p {
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
@@ -104,8 +103,13 @@ html, body {
 
 .hero-content {
   width: 100%;
-  max-width: 1400px; /* Ampliado para que ocupe todo el ancho visual simétrico */
+  max-width: 1400px;
+  min-height: 76vh; /* Le da altura para repartir arriba y abajo */
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .hero-badge {
@@ -148,6 +152,8 @@ html, body {
   gap: 1rem;
   justify-content: center;
   flex-wrap: wrap;
+  margin-top: auto; /* Empuja los botones bien abajo */
+  padding-top: 2rem;
 }
 
 .btn-hero-whatsapp {

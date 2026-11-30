@@ -154,14 +154,16 @@ function App() {
           💬 WhatsApp
         </a>
       </header>
-
-      <section className="hero">
+<section className="hero">
         <div className="hero-content">
-          <span className="hero-badge">Pintura y Mantenimiento Profesional</span>
-          <h1>Confianza y calidad en <span>cada obra</span>.</h1>
-          <p>
-            Soluciones integrales de pintura, acabados y mantenimiento para hogares, comercios y desarrollos en Córdoba. Prolijidad y cumplimiento garantizado.
-          </p>
+          <div className="hero-top">
+            <span className="hero-badge">Pintura y Mantenimiento Profesional</span>
+            <h1>Confianza y calidad en <span>cada obra</span>.</h1>
+            <p>
+              Soluciones integrales de pintura, acabados y mantenimiento para hogares, comercios y desarrollos en Córdoba. Prolijidad y cumplimiento garantizado.
+            </p>
+          </div>
+
           <div className="hero-buttons">
             <a 
               href="#contacto"

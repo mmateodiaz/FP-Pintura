@@ -36,23 +36,23 @@ const categoriasTrabajos = [
     portada: '/interior1.png',
     fotos: [
       {
-        src: '/interior.png',
+        src: '/interior1.png',
         subtitulo: 'Renovación completa de ambientes interiores con terminación impecable.',
       },
       {
-        src: '/Interior1.png',
+        src: '/Interior2.png',
         subtitulo: 'Aplicación con rodillo en nichos, estantes y paredes con terminación uniforme.',
       },
       {
-        src: '/Interior2.png',
+        src: '/Interior3.png',
         subtitulo: 'Terminaciones detalladas junto a aberturas y ventanales interiores.',
       },
       {
-        src: '/Interior3.png',
+        src: '/Interior4.png',
         subtitulo: 'Trabajo en equipo y organización en ambientes amplios y luminosos.',
       },
       {
-        src: '/Interior4.png',
+        src: '/Interior5.png',
         subtitulo: 'Aplicación de pintura gris en paredes y cielorrasos con cobertura pareja.',
       },
     ],

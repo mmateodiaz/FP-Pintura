@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "fp-pintura-app.vercel.app"
+        }
+      ],
+      "destination": "https://www.fp-pintura.com.ar/:path*",
+      "permanent": true
+    }
+  ]
+}

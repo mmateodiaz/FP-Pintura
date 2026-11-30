@@ -76,9 +76,14 @@ html, body {
 
 /* Hero Section con el mismo ancho exacto de punta a punta que la barra superior */
 .hero {
-  width: 100%;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
   background:
-    linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.58)),
+    linear-gradient(rgba(15, 23, 42, 0.58), rgba(15, 23, 42, 0.72)),
     url('/fp-fondo.jpeg') center / cover no-repeat,
     #1b2a4a;
   color: #f1f5f9;
@@ -90,6 +95,11 @@ html, body {
   justify-content: center;
   min-height: 85vh;
   margin-top: 73px;
+}
+
+.hero h1,
+.hero p {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
 }
 
 .hero-content {

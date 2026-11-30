@@ -33,26 +33,26 @@ const categoriasTrabajos = [
     id: 'interiores',
     titulo: 'Renovación de Interiores',
     descripcion: 'Prolijidad absoluta y cuidado de los espacios en cada ambiente.',
-    portada: '/interior.png',
+    portada: '/interior1.png',
     fotos: [
       {
         src: '/interior.png',
         subtitulo: 'Renovación completa de ambientes interiores con terminación impecable.',
       },
       {
-        src: '/Interior1.jpg',
+        src: '/Interior1.png',
         subtitulo: 'Aplicación con rodillo en nichos, estantes y paredes con terminación uniforme.',
       },
       {
-        src: '/Interior2.jpg',
+        src: '/Interior2.png',
         subtitulo: 'Terminaciones detalladas junto a aberturas y ventanales interiores.',
       },
       {
-        src: '/Interior3.jpg',
+        src: '/Interior3.png',
         subtitulo: 'Trabajo en equipo y organización en ambientes amplios y luminosos.',
       },
       {
-        src: '/Interior4.jpg',
+        src: '/Interior4.png',
         subtitulo: 'Aplicación de pintura gris en paredes y cielorrasos con cobertura pareja.',
       },
     ],

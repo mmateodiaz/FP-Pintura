@@ -12,7 +12,7 @@ const fotosEquipo = [
     descripcion: 'Actualización constante junto a proveedores líderes como Alba y Pintecord.',
   },
   {
-    src: '/Empleado3.jpg',
+    src: '/InteriorCubierto.jpeg',
     titulo: 'Terminaciones al Detalle',
     descripcion: 'Recortes precisos y protección completa de zócalos y aberturas.',
   },

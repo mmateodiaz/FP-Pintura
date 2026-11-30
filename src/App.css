@@ -598,23 +598,17 @@ footer {
 
 @media (max-width: 768px) {
   /* Hacemos que todas las grillas pasen a 1 sola columna en celulares */
-  .services-grid {
-    grid-template-columns: 1fr;
-    padding: 0 1rem;
-  }
-
-  .gallery-grid {
-    grid-template-columns: 1fr;
-    padding: 0 1rem;
-  }
-
-  .steps-grid {
-    grid-template-columns: 1fr;
-    padding: 0 1rem;
-  }
-
+  .services-grid,
+  .gallery-grid,
+  .steps-grid,
   .form-row {
-    grid-template-columns: 1fr; /* Los selects del formulario bajan ordenados uno abajo del otro */
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid,
+  .gallery-grid,
+  .steps-grid {
+    padding: 0 1rem;
   }
 
   /* Ocultamos los links de navegación del header y dejamos el botón de WhatsApp */
@@ -622,12 +616,49 @@ footer {
     display: none;
   }
 
-  .hero h1 {
-    font-size: 2.5rem; /* Achicamos un poco el título principal para que no rompa la pantalla */
+  /* Ajustes del Hero para pantallas verticales (celular) */
+  .hero {
+    min-height: 78vh;
+    padding: 3rem 1.25rem 2.5rem 1.25rem;
+    background:
+      linear-gradient(rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.72)),
+      url('/fp-fondo.jpeg') center center / contain no-repeat,
+      #1b2a4a;
   }
 
-  .hero {
-    padding: 10rem 1.5rem 6rem 1.5rem;
+  .hero-content {
+    min-height: 66vh;
+    justify-content: space-between;
+  }
+
+  .hero-badge {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.9rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero p {
+    font-size: 0.98rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 320px;
+    gap: 0.75rem;
+  }
+
+  .btn-hero-whatsapp,
+  .btn-hero-outline {
+    width: 100%;
+    padding: 0.85rem 1.5rem;
+    text-align: center;
   }
 
   section {

@@ -77,7 +77,10 @@ html, body {
 /* Hero Section con el mismo ancho exacto de punta a punta que la barra superior */
 .hero {
   width: 100%;
-  background: linear-gradient(rgba(27, 42, 74, 0.72), rgba(15, 23, 42, 0.78)), url('/fp-fondo.jpg') center / contain no-repeat, #f8fafc;
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.58)),
+    url('/fp-fondo.jpeg') center / cover no-repeat,
+    #1b2a4a;
   color: #f1f5f9;
   padding: 13rem 4% 9rem 4%;
   text-align: center;

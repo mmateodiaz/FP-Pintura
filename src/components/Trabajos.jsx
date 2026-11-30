@@ -92,25 +92,25 @@ const categoriasTrabajos = [
     portada: '/limpiezatejas.png',
     fotos: [
       {
-        src: '/limpiezatejas.png',
-        subtitulo: 'Limpieza profunda, hidrolavado y protección de techos de tejas.',
-      },
-      {
-        src: '/Madera2.jpg',
-        subtitulo: 'Preparación, lijado y restauración de pisos y estructuras de madera.',
-      },
-      {
-        src: '/Madera3.jpg',
-        subtitulo: 'Aplicación de protector y lasur en puertas de madera con piso protegido.',
-      },
-      {
-        src: '/Madera4.jpg',
-        subtitulo: 'Tratamiento y detalles en celosías y postigos exteriores.',
-      },
-      {
-        src: '/Madera1.jpg',
-        subtitulo: 'Terminación final con veta realzada y protección duradera en aberturas.',
-      },
+  src: '/limpiezatejas.png',
+  subtitulo: 'Limpieza y tratamiento de tejas y superficies.',
+},
+{
+  src: '/Foto2-Madera.webp',
+  subtitulo: 'Lijado mecánico con lijadora orbital sobre madera.',
+},
+{
+  src: '/Foto3-Madera.jpg',
+  subtitulo: 'Hidrolavado a presión en cubierta de tejas.',
+},
+{
+  src: '/Foto4-Madera.jpg',
+  subtitulo: 'Lijado manual y preparación de celosías y aberturas.',
+},
+{
+  src: '/Foto5-Madera.jpg',
+  subtitulo: 'Terminación final en puerta doble de madera.',
+},
     ],
   },
 ];

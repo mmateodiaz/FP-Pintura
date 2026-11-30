@@ -61,27 +61,27 @@ const categoriasTrabajos = [
     id: 'impermeabilizacion',
     titulo: 'Impermeabilización',
     descripcion: 'Protección y sellado profesional de techos, muros y medianeras.',
-    portada: '/impermeabilizacion.png',
+    portada: '/Foto1-Imperm.jpg',
     fotos: [
       {
-        src: '/impermeabilizacion.png',
-        subtitulo: 'Impermeabilización de muros, medianeras y cubiertas contra filtraciones.',
+        src: '/Foto1-Imperm.jpg',
+        subtitulo: 'Impermeabilización exterior en fachada y muros.',
       },
       {
-        src: '/Impermeabilizacion1.jpg',
-        subtitulo: 'Retiro completo de membrana vieja deteriorada para preparar la base.',
+        src: '/Foto2-Imperm.jpg',
+        subtitulo: 'Sellado y tratamiento en bordes y babetas de terraza.',
       },
       {
-        src: '/Impermeabilizacion3.jpg',
-        subtitulo: 'Hidrolavado a presión de la losa para eliminar hongos, polvo y material suelto.',
+        src: '/Foto3-Imperm.jpg',
+        subtitulo: 'Aplicación a pincel en sectores de recorte y mampostería.',
       },
       {
-        src: '/Impermeabilizacion2.jpg',
-        subtitulo: 'Aplicación de membrana líquida elastomérica y refuerzo en juntas de cubierta.',
+        src: '/Foto4-Imperm.jpg',
+        subtitulo: 'Impermeabilización de superficie y cubierta en altura.',
       },
       {
-        src: '/Impermeabilizacion4.jpg',
-        subtitulo: 'Sellado con venda geotextil en babetas y encuentros con cargas perimetrales.',
+        src: '/Foto5-Imperm.jpg',
+        subtitulo: 'Terminación en revestimiento de piedra y aberturas.',
       },
     ],
   },

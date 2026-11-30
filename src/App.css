@@ -77,9 +77,9 @@ html, body {
 /* Hero Section con el mismo ancho exacto de punta a punta que la barra superior */
 .hero {
   width: 100%;
-  background: linear-gradient(rgba(27, 42, 74, 0.92), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+  background: linear-gradient(rgba(27, 42, 74, 0.72), rgba(15, 23, 42, 0.78)), url('/fp-fondo.jpg') center / contain no-repeat, #f8fafc;
   color: #f1f5f9;
-  padding: 13rem 4% 9rem 4%; /* Mismo padding horizontal que el navbar (4%) */
+  padding: 13rem 4% 9rem 4%;
   text-align: center;
   display: flex;
   flex-direction: column;

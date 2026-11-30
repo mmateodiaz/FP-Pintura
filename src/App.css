@@ -213,11 +213,26 @@ section {
 /* Grillas amplias y distribuidas a lo ancho */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 2rem;
   width: 100%;
   max-width: 1400px;
   margin: 0 auto;
+}
+
+@media (min-width: 769px) {
+  .services-grid .service-card {
+    grid-column: span 2;
+  }
+
+  /* Centra las últimas 2 tarjetas en la segunda fila */
+  .services-grid .service-card:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+
+  .services-grid .service-card:nth-child(5) {
+    grid-column: 4 / span 2;
+  }
 }
 
 .service-card {

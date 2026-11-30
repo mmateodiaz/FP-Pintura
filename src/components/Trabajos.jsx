@@ -33,10 +33,10 @@ const categoriasTrabajos = [
     id: 'interiores',
     titulo: 'Renovación de Interiores',
     descripcion: 'Prolijidad absoluta y cuidado de los espacios en cada ambiente.',
-    portada: '/interior1.png',
+    portada: '/Interior1.png',
     fotos: [
       {
-        src: '/interior1.png',
+        src: '/Interior1.png',
         subtitulo: 'Renovación completa de ambientes interiores con terminación impecable.',
       },
       {

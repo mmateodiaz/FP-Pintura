@@ -1393,3 +1393,7 @@ footer.footer {
   border-radius: 999px;
   white-space: nowrap;
 }
+
+section[id] {
+  scroll-margin-top: 85px;
+}

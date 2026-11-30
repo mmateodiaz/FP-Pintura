@@ -63,7 +63,13 @@ function App() {
   };
 
   useEffect(() => {
-    obtenerResenas();
+    const cargarYScrollear = async () => {
+      await obtenerResenas();
+      if (window.location.hash === '#resenas') {
+        document.getElementById('resenas')?.scrollIntoView({ behavior: 'smooth' });
+      }
+    };
+    cargarYScrollear();
   }, []);
 
   // Enviar nueva reseña a Supabase

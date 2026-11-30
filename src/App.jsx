@@ -128,14 +128,7 @@ function App() {
     };
   }, []);
 
-<ul className="nav-links">
-  <li><a href="#servicios">Servicios</a></li>
-  <li><a href="#trabajos">Trabajos</a></li>
-  <li><a href="#proceso">Cómo Trabajamos</a></li>
-  <li><a href="#equipo">Equipo</a></li>
-  <li><a href="#resenas">Reseñas</a></li>
-  <li><a href="#contacto">Contacto</a></li>
-</ul>
+
 
   return (
     <div>
@@ -215,6 +208,13 @@ function App() {
             <h3>Impermeabilización</h3>
             <p>Protección profesional de techos, medianeras y muros contra humedad, filtraciones y agentes climáticos.</p>
           </div>
+          
+          <div className="service-card">
+            <div className="service-icon">🏊‍♂️</div>
+            <h3>Pintura de Piletas</h3>
+            <p>Preparación de superficie y aplicación de pintura específica para piscinas con máxima resistencia al agua y el sol.</p>
+          </div>
+
         </div>
       </section>
 
@@ -447,6 +447,7 @@ function App() {
                     <option value="Efectos Especiales">Efectos Especiales</option>
                     <option value="Diseño y Ambientación">Diseño y Ambientación</option>
                     <option value="Impermeabilización">Impermeabilización</option>
+                    <option value="Pintura de Piletas">Pintura de Piletas</option>
                   </select>
                 </div>
               </div>

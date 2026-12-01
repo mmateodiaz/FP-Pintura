@@ -113,7 +113,7 @@ const categoriasTrabajos = [
 },
     ],
   },
-];
+
 
 
 {
@@ -143,8 +143,9 @@ const categoriasTrabajos = [
         subtitulo: 'Terminación final en piscina bajo pérgola con excelente cobertura.',
       },
     ],
-  },
+},
 
+];
 export default function Trabajos() {
   const [categoriaActiva, setCategoriaActiva] = useState(null);
   const [indiceFoto, setIndiceFoto] = useState(0);

@@ -115,6 +115,36 @@ const categoriasTrabajos = [
   },
 ];
 
+
+{
+    id: 'piletas',
+    titulo: 'Pintura de Piletas',
+    descripcion: 'Preparación de superficie y recubrimiento especializado para piscinas.',
+    portada: '/Pileta1.jpg',
+    fotos: [
+      {
+        src: '/Pileta1.jpg',
+        subtitulo: 'Pintura integral de piscina con terminación azul uniforme y bordes prolijos.',
+      },
+      {
+        src: '/Pileta2.jpg',
+        subtitulo: 'Piscina renovada con pintura de alta resistencia al agua y el sol.',
+      },
+      {
+        src: '/Pileta3.jpg',
+        subtitulo: 'Acabado parejo en paredes, piso y escalera revestida.',
+      },
+      {
+        src: '/Pileta4.jpg',
+        subtitulo: 'Renovación completa de pileta de fibra / material con recubrimiento específico.',
+      },
+      {
+        src: '/Pileta5.jpg',
+        subtitulo: 'Terminación final en piscina bajo pérgola con excelente cobertura.',
+      },
+    ],
+  },
+
 export default function Trabajos() {
   const [categoriaActiva, setCategoriaActiva] = useState(null);
   const [indiceFoto, setIndiceFoto] = useState(0);
